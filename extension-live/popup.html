@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            width: 320px;
+            padding: 15px;
+            margin: 0;
+            background-color: #f9f9f9;
+        }
+
+        label {
+            font-size: 13px;
+            color: #333;
+            margin-bottom: 5px;
+            display: block;
+        }
+
+        select {
+            width: 100%;
+            padding: 6px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 3px;
+            font-size: 13px;
+        }
+
+        optgroup {
+            font-weight: bold;
+            font-style: normal;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            background: #065fd4;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        button:hover {
+            background: #0056b3;
+        }
+
+        button:disabled {
+            background: #999;
+            cursor: not-allowed;
+        }
+
+        #status {
+            margin-top: 10px;
+            font-size: 12px;
+            text-align: center;
+            min-height: 15px;
+        }
+
+        .spinner {
+            display: inline-block;
+            width: 12px;
+            height: 12px;
+            border: 2px solid rgba(0, 0, 0, 0.1);
+            border-radius: 50%;
+            border-top-color: #065fd4;
+            animation: spin 1s ease-in-out infinite;
+            margin-right: 5px;
+            vertical-align: middle;
+        }
+
+        @keyframes spin {
+            to {
+                transform: rotate(360deg);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <label for="formatSelect">Format</label>
+    <select id="formatSelect">
+        <optgroup label="Audio">
+            <option value="mp3" selected>MP3</option>
+            <option value="m4a">M4A</option>
+            <option value="webm">WEBM</option>
+            <option value="aac">AAC</option>
+            <option value="flac">FLAC</option>
+            <option value="opus">OPUS</option>
+            <option value="ogg">OGG</option>
+            <option value="wav">WAV</option>
+        </optgroup>
+        <optgroup label="Video">
+            <option value="144">MP4 (144p)</option>
+            <option value="240">MP4 (240p)</option>
+            <option value="360">MP4 (360p)</option>
+            <option value="480">MP4 (480p)</option>
+            <option value="720">MP4 (720p)</option>
+            <option value="1080">MP4 (1080p)</option>
+            <option value="1440">MP4 (1440p)</option>
+            <option value="4k">WEBM (4K)</option>
+        </optgroup>
+    </select>
+
+    <button id="downloadBtn">Download</button>
+    <div id="status"></div>
+
+    <script src="popup.js"></script>
+</body>
+
+</html>

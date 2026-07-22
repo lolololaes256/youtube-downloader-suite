@@ -1,0 +1,9 @@
+/target
+/downloads
+Cargo.lock
+yt-dlp
+yt-dlp.exe
+ffmpeg
+ffmpeg.exe
+ffprobe
+ffprobe.exe

@@ -1,0 +1,19 @@
+{
+    "manifest_version": 3,
+    "name": "Local YT Downloader",
+    "version": "1.0",
+    "description": "Download YouTube videos via local Rust backend.",
+    "permissions": [
+        "activeTab",
+        "downloads"
+    ],
+    "action": {
+        "default_popup": "popup.html"
+    },
+    "background": {
+        "service_worker": "background.js"
+    },
+    "host_permissions": [
+        "https://seal-baptist-integration-def.trycloudflare.com/*"
+    ]
+}
